@@ -1,0 +1,170 @@
+/* 
+
+
+.dm-migration-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: white;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+.dm-migration-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #e1e1e1;
+  background: #f8f9fa;
+}
+
+.dm-back-button, .dm-close-button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.dm-migration-content {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.dm-error-message {
+  background: #fee;
+  color: #c33;
+  padding: 0.75rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  border: 1px solid #fcc;
+}
+
+.dm-time-selection-panel,
+.dm-database-panels {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.dm-panel-header {
+  margin-bottom: 1.5rem;
+}
+
+.dm-panel-header h3 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+}
+
+.dm-panel-header p {
+  margin: 0;
+  color: #666;
+}
+
+.dm-time-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.dm-form-group {
+  margin-bottom: 1rem;
+}
+
+.dm-form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.dm-form-group input,
+.dm-form-group select {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.dm-confirm-time-button,
+.dm-migrate-button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+}
+
+.dm-confirm-time-button:disabled,
+.dm-migrate-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.dm-database-panels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.dm-database-panel {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e1e1e1;
+}
+
+.dm-migration-controls {
+  grid-column: 1 / -1;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #e1e1e1;
+}
+
+.dm-progress-section {
+  margin-top: 1rem;
+}
+
+.dm-progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.dm-progress-bar {
+  height: 8px;
+  background: #e1e1e1;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.dm-progress-fill {
+  height: 100%;
+  background: #007bff;
+  transition: width 0.3s ease;
+}
+
+.dm-status-text {
+  margin-top: 0.5rem;
+  color: #666;
+  font-style: italic;
+}
+
+.dm-no-data-message {
+  color: #666;
+  font-style: italic;
+  margin: 0.5rem 0 0 0;
+  font-size: 0.9rem;
+} */

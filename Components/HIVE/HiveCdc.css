@@ -1,0 +1,65 @@
+.cdc-monitor {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  max-height: 600px;
+  overflow-y: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+ 
+.cdc-monitor h2 {
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  color: #333;
+}
+ 
+.cdc-event-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+ 
+.cdc-event {
+  background-color: #f9f9f9;
+  border-left: 5px solid #ccc;
+  margin-bottom: 12px;
+  padding: 10px 15px;
+  border-radius: 4px;
+  font-family: monospace;
+  white-space: pre-wrap;
+}
+ 
+.cdc-event strong {
+  color: #444;
+}
+ 
+.cdc-event.insert {
+  border-left-color: #4caf50;
+}
+ 
+.cdc-event.update {
+  border-left-color: #2196f3;
+}
+ 
+.cdc-event.delete {
+  border-left-color: #f44336;
+}
+ 
+.cdc-event code {
+  font-family: monospace;
+  background-color: #eef;
+  padding: 2px 4px;
+  border-radius: 4px;
+  margin-left: 6px;
+}
+ 
+.cdc-event pre {
+  background-color: #f3f3f3;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+ 

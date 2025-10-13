@@ -1,0 +1,367 @@
+/* a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black; 
+  padding: 10px 0; 
+  color: #eeeeee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
+  width: 100%; 
+}
+
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px; 
+  margin: 0 auto;
+  padding: 0 50px; 
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.navbar-logo {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+ 
+}
+
+.navbar-title {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: white;
+  user-select: none;
+  margin: 0;
+  padding-left: 30px;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 22px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.navbar-item {
+   padding-left: 10px; 
+  padding-bottom: 10px;
+  padding-top: 10px;
+  padding-right: 20px;
+  border-radius: 5px;
+  transition: color 0.3s ease;
+  color: white;
+  cursor: pointer;
+}
+
+.navbar-item:hover {
+  color: #086cd9;
+}
+
+.active-link {
+  
+  font-weight: 700;
+}
+
+
+.mobile-menu-icon {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  user-select: none;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: #29b5e8;
+  transition: 0.4s;
+  border-radius: 2px;
+}
+
+.change:nth-child(1) {
+  transform: rotate(-45deg) translate(-6px, 6px);
+}
+
+.change:nth-child(2) {
+  opacity: 0;
+}
+
+.change:nth-child(3) {
+  transform: rotate(45deg) translate(-6px, -6px);
+}
+
+@media (max-width: 960px) {
+  .navbar-container {
+    padding: 0 20px; /* Reduced padding for mobile 
+  }
+
+  .navbar-menu {
+    position: fixed;
+    top: 60px;
+    right: 0;
+    height: calc(100% - 60px);
+    background-color: #000000; /* Black background for mobile menu 
+    flex-direction: column;
+    width: 220px;
+    padding: 20px 10px;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    box-shadow: -3px 0 10px rgb(0 0 0 / 0.3);
+    z-index: 99;
+  }
+
+  .navbar-menu.active {
+    transform: translateX(0);
+  }
+
+  .navbar-item {
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+  }
+
+  .mobile-menu-icon {
+    display: flex;
+  }
+
+  .navbar-left {
+    gap: 10px;
+  }
+
+  .navbar-title {
+    font-size: 1.2rem;
+  }
+} */
+
+
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ 
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black; /* Full black background */
+  padding: 10px 0; /* Remove side padding to allow full width */
+  color: #eeeeee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
+  width: 100%; /* Ensure full width */
+}
+ 
+/* Container for navbar content to center it */
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px; /* Adjust this value as needed */
+  margin: 0 auto;
+  padding: 0 50px; /* Padding inside the container */
+}
+ 
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+ 
+.navbar-logo {
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  /* color:white */
+}
+ 
+.navbar-title {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: white;
+  user-select: none;
+  margin: 0;
+  padding-left: 30px;
+}
+ 
+.navbar-menu {
+  display: flex;
+  gap: 22px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+ 
+.navbar-item {
+  /* padding-left: 10px; */
+  padding-bottom: 10px;
+  padding-top: 10px;
+  padding-right: 20px;
+  border-radius: 5px;
+  transition: color 0.3s ease;
+  color: white;
+  cursor: pointer;
+}
+ 
+.navbar-item:hover {
+  color: #086cd9;
+}
+ 
+.active-link {
+  /* color: #29b5e8; */
+  font-weight: 700;
+}
+ 
+/* Mobile menu styles */
+.mobile-menu-icon {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  user-select: none;
+}
+ 
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: #29b5e8;
+  transition: 0.4s;
+  border-radius: 2px;
+}
+ 
+.change:nth-child(1) {
+  transform: rotate(-45deg) translate(-6px, 6px);
+}
+ 
+.change:nth-child(2) {
+  opacity: 0;
+}
+ 
+.change:nth-child(3) {
+  transform: rotate(45deg) translate(-6px, -6px);
+}
+ 
+@media (max-width: 960px) {
+  .navbar-container {
+    padding: 0 20px; /* Reduced padding for mobile */
+  }
+ 
+  .navbar-menu {
+    position: fixed;
+    top: 60px;
+    right: 0;
+    height: calc(100% - 60px);
+    background-color: #000000; /* Black background for mobile menu */
+    flex-direction: column;
+    width: 220px;
+    padding: 20px 10px;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    box-shadow: -3px 0 10px rgb(0 0 0 / 0.3);
+    z-index: 99;
+  }
+ 
+  .navbar-menu.active {
+    transform: translateX(0);
+  }
+ 
+  .navbar-item {
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+  }
+ 
+  .mobile-menu-icon {
+    display: flex;
+  }
+ 
+  .navbar-left {
+    gap: 10px;
+  }
+ 
+  .navbar-title {
+    font-size: 1.2rem;
+  }
+}
+ 
+  /*added styling so the dropdown works*/
+/* Dropdown Container */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+ 
+/* Dropdown Title */
+.dropdown-title {
+  padding: 10px;
+  color: white;
+  font-weight: 500;
+}
+ 
+/* Dropdown Content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;       /* appear below the "Migration" text */
+  left: 0;
+  background-color: #333;
+  min-width: 160px;
+  z-index: 1000;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3); /* make it stand out */
+}
+ 
+/* Dropdown Items */
+.dropdown-content .dropdown-item {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
+ 
+.dropdown-content .dropdown-item:hover {
+  /* background-color: #444; */
+  background-color: rgb(106, 104, 211) !important;
+}
+ 
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+ 
+.dropdown-content {
+  background-color: #444;
+  /* background-color: rgb(106, 104, 211) !important; */
+}
+.dropdown-icon {
+  width: 24px;       /* or whatever size fits your design */
+  height: auto;      /* keep aspect ratio */
+  vertical-align: middle;
+  margin-right: 8px;
+}
+.nav-link {
+  cursor: pointer;
+}
+ 
+ 

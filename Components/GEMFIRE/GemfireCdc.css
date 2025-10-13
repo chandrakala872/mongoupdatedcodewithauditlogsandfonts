@@ -1,0 +1,130 @@
+.hive-cdc-container {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 20px 0;
+  background-color: #f9f9f9;
+}
+ 
+.cdc-info {
+  margin-bottom: 20px;
+}
+ 
+.monitoring-active {
+  margin-top: 15px;
+  padding: 15px;
+  background-color: #e8f5e8;
+  border-radius: 5px;
+  border-left: 4px solid #4caf50;
+}
+ 
+.monitoring-status.success {
+  color: #4caf50;
+  font-weight: bold;
+}
+ 
+.monitoring-status.inactive {
+  color: #f44336;
+  font-weight: bold;
+}
+ 
+.target-info {
+  margin: 10px 0;
+  font-family: monospace;
+}
+ 
+.stop-cdc-button {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+ 
+.stop-cdc-button:hover:not(:disabled) {
+  background-color: #d32f2f;
+}
+ 
+.stop-cdc-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+ 
+.reset-cdc-button {
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+ 
+.reset-cdc-button:hover {
+  background-color: #1976d2;
+}
+ 
+.status-message {
+  display: inline-flex;              /* shrink to content size */
+  align-items: center;
+  padding: 10px 16px;
+  border-radius: 4px;
+  margin: 10px auto;
+  max-width: 100%;                  /* optional: limit to container width */
+  white-space: nowrap;              /* prevent wrapping */
+  box-sizing: border-box;
+}
+ 
+ 
+.status-message.success {
+  background-color: #e8f5e8;
+  color: #4caf50;
+  border: 1px solid #4caf50;
+}
+ 
+.status-message.error {
+  background-color: #ffebee;
+  color: #f44336;
+  border: 1px solid #f44336;
+}
+ 
+.active-mappings {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #fff3e0;
+  border-radius: 5px;
+  border-left: 4px solid #ff9800;
+}
+ 
+.active-mappings h4 {
+  margin-top: 0;
+  color: #ff9800;
+}
+ 
+.active-mappings ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+ 
+.active-mappings li {
+  padding: 5px 0;
+  border-bottom: 1px solid #ffe0b2;
+}
+ 
+.active-mappings li:last-child {
+  border-bottom: none;
+}
+ 
+.stopped-message {
+  color: #f44336;
+  font-weight: bold;
+}
+ 
+.cdc-simple-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}

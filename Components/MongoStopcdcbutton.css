@@ -1,0 +1,106 @@
+
+.stop-cdc-button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.stop-cdc-button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  font-weight: 500;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.stop-cdc-button:hover:not(:disabled) {
+  background-color: #c82333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.stop-cdc-button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.stop-cdc-button.stopping {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.stop-cdc-button.stopping:hover:not(:disabled) {
+  background-color: #e0a800;
+}
+
+.stop-cdc-button.stopped {
+  background-color: #28a745;
+}
+
+.stop-cdc-button.stopped:hover:not(:disabled) {
+  background-color: #218838;
+}
+
+.button-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.stopping-message {
+  color: #6c757d;
+  font-size: 14px;
+  text-align: center;
+}
+
+.error-message {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: 1px solid #f5c6cb;
+  text-align: center;
+  max-width: 300px;
+}
+
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: 1px solid #c3e6cb;
+  text-align: center;
+  max-width: 300px;
+}
+
+.retry-button,
+.reset-button {
+  background-color: transparent;
+  border: 1px solid currentColor;
+  color: inherit;
+  padding: 4px 8px;
+  border-radius: 3px;
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.retry-button:hover,
+.reset-button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
