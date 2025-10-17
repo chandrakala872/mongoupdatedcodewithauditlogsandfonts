@@ -416,11 +416,11 @@ select:disabled {
 }
 
 .source-panel .collection-item input[type="checkbox"] {
-  accent-color: #4285f4;
+  accent-color: #000000;
 }
 
 .target-panel .collection-item input[type="checkbox"] {
-  accent-color: #34a853;
+  accent-color: #000000;
 }
 
 .collection-item input[type="checkbox"]:disabled {

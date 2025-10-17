@@ -1022,7 +1022,9 @@ const HBaseMigration = ({ onSettingsChange, onTableSelect }) => {
                       onChange={e => handleTableCheckboxChange(table, e.target.checked)}
                       disabled={isLoading || !selectedNamespace}
                     />
-                    <span>{table === "All" ? "All Tables" : table}</span>
+                    {/* changed */}
+                     <span >{table === "All" ? "All Tables" : table}</span>
+                    {/* <span>{table === "All" ? "All Tables" : table}</span> */}
                   </label>
                 </div>
               ))}
@@ -1072,7 +1074,8 @@ const HBaseMigration = ({ onSettingsChange, onTableSelect }) => {
                       onChange={e => handleCollectionCheckboxChange(collection, e.target.checked)}
                       disabled={isLoading || !selectedScope}
                     />
-                    <span>{collection === "All" ? "All Collections" : collection}</span>
+                     {/* <span style={{ color: 'black' }}>{table === "All" ? "All Tables" : table}</span> */}
+                    <span     >{collection === "All" ? "All Collections" : collection}</span>
                   </label>
                 </div>
               ))}

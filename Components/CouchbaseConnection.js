@@ -1,6 +1,7 @@
 
-
+// it s working with jwt cocuhabse connection
  import React, { useState } from "react";
+ import "./CouchbaseConnection1.css"
  
 const CouchbaseConnection = ({ onConnected }) => {
   const [url, setUrl] = useState("");

@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
-import { useAuth0 } from '@auth0/auth0-react';
+// import { useAuth0 } from '@auth0/auth0-react';
 import { useNavigate } from 'react-router-dom';
 import './Conectiondb.css';
  
@@ -22,7 +22,7 @@ const prependAll = (arr) => {
 };
  
 const Conectiondb = () => {
-  const { getAccessTokenSilently } = useAuth0();
+  // const { getAccessTokenSilently } = useAuth0();
   const navigate = useNavigate();
  
   // --- Mongo state ---
@@ -48,7 +48,7 @@ const Conectiondb = () => {
  
   const getAuthHeader = async () => {
     const token = await getAccessTokenSilently();
-    return { Authorization: `Bearer ${token}` };
+    // return { Authorization: `Bearer ${token}` };
   };
  
   // === Mongo connect ===
